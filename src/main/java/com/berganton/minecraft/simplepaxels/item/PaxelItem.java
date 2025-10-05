@@ -35,7 +35,7 @@ public class PaxelItem extends MiningToolItem {
     }
 
     public static PaxelItem factory(Item axeItem, Item pickaxeItem, Item shovelItem) {
-        return factory(axeItem, pickaxeItem, shovelItem);
+        return factory((AxeItem) axeItem, (PickaxeItem) pickaxeItem, (ShovelItem) shovelItem);
     }
 
     public AxeItem getAxeItem() {
