@@ -12,8 +12,8 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper.WrapperLookup;
 import net.minecraft.registry.tag.ItemTags;
 
-public class SimplePaxelItemTagProvider extends FabricTagProvider<Item> {
-    public SimplePaxelItemTagProvider(FabricDataOutput output, CompletableFuture<WrapperLookup> registriesFuture) {
+public class ModItemTagProvider extends FabricTagProvider<Item> {
+    public ModItemTagProvider(FabricDataOutput output, CompletableFuture<WrapperLookup> registriesFuture) {
         super(output, RegistryKeys.ITEM, registriesFuture);
     }
 

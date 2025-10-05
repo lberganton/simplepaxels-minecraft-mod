@@ -11,8 +11,8 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.registry.RegistryWrapper.WrapperLookup;
 import net.minecraft.registry.tag.BlockTags;
 
-public class SimplePaxelBlockTagProvider extends FabricTagProvider<Block> {
-    public SimplePaxelBlockTagProvider(FabricDataOutput output, CompletableFuture<WrapperLookup> registriesFuture) {
+public class ModBlockTagProvider extends FabricTagProvider<Block> {
+    public ModBlockTagProvider(FabricDataOutput output, CompletableFuture<WrapperLookup> registriesFuture) {
         super(output, RegistryKeys.BLOCK, registriesFuture);
     }
 
