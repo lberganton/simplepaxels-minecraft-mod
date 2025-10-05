@@ -5,10 +5,12 @@ import com.berganton.minecraft.simplepaxels.tag.ModBlockTags;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.item.AxeItem;
 import net.minecraft.item.Item;
+import net.minecraft.item.ItemUsageContext;
 import net.minecraft.item.MiningToolItem;
 import net.minecraft.item.PickaxeItem;
 import net.minecraft.item.ShovelItem;
 import net.minecraft.item.ToolMaterial;
+import net.minecraft.util.ActionResult;
 
 public class PaxelItem extends MiningToolItem {
     private final AxeItem axeItem;
@@ -36,6 +38,12 @@ public class PaxelItem extends MiningToolItem {
 
     public static PaxelItem factory(Item axeItem, Item pickaxeItem, Item shovelItem) {
         return factory((AxeItem) axeItem, (PickaxeItem) pickaxeItem, (ShovelItem) shovelItem);
+    }
+
+    @Override
+    public ActionResult useOnBlock(ItemUsageContext context) {
+        ActionResult axeResult = axeItem.useOnBlock(context);
+        return axeResult.isAccepted() ? axeResult : shovelItem.useOnBlock(context);
     }
 
     public AxeItem getAxeItem() {
