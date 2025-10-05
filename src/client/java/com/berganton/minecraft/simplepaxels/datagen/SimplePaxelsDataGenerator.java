@@ -8,5 +8,6 @@ public class SimplePaxelsDataGenerator implements DataGeneratorEntrypoint {
 	public void onInitializeDataGenerator(FabricDataGenerator fabricDataGenerator) {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
         pack.addProvider(SimplePaxelItemTagProvider::new);
+        pack.addProvider(SimplePaxelBlockTagProvider::new);
 	}
 }
