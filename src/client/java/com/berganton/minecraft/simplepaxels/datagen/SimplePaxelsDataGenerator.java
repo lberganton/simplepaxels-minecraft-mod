@@ -1,4 +1,4 @@
-package com.berganton.minecraft.simplepaxels;
+package com.berganton.minecraft.simplepaxels.datagen;
 
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;

@@ -18,7 +18,7 @@
 			"com.berganton.minecraft.simplepaxels.SimplePaxelsClient"
 		],
 		"fabric-datagen": [
-			"com.berganton.minecraft.simplepaxels.SimplePaxelsDataGenerator"
+			"com.berganton.minecraft.simplepaxels.datagen.SimplePaxelsDataGenerator"
 		]
 	},
 	"mixins": [],
