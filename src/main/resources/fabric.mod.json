@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "simplepaxels",
+	"version": "${version}",
+	"name": "SimplePaxels",
+	"description": "A mod that adds paxels to the game.",
+	"authors": [
+		"Lucas Berganton"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/simplepaxels/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.berganton.minecraft.simplepaxels.SimplePaxels"
+		],
+		"client": [
+			"com.berganton.minecraft.simplepaxels.SimplePaxelsClient"
+		],
+		"fabric-datagen": [
+			"com.berganton.minecraft.simplepaxels.SimplePaxelsDataGenerator"
+		]
+	},
+	"mixins": [],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
