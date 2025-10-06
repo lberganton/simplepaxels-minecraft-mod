@@ -1,6 +1,6 @@
-// 1.21.1	2025-10-05T21:41:17.16861868	SimplePaxels/Recipes
-2c16e3007d1b8908c9f6c55a06057a0f7b02ddf6 data/simplepaxels/advancement/recipes/tools/diamond_paxel.json
+// 1.21.1	2025-10-06T06:05:40.490508499	SimplePaxels/Recipes
 d5edf4d136ef0e555d4547c5a5d8ddec9d425cfb data/simplepaxels/advancement/recipes/tools/iron_paxel.json
+2c16e3007d1b8908c9f6c55a06057a0f7b02ddf6 data/simplepaxels/advancement/recipes/tools/diamond_paxel.json
 cdeceefd3adba07146706a40a043b4a546fb6779 data/simplepaxels/advancement/recipes/tools/wooden_paxel.json
 c1845813166b225d766a7cfdb47e3b22ca9b17fe data/simplepaxels/recipe/diamond_paxel.json
 271a44dfb126d4cbcac545e474b5b75dd365b961 data/simplepaxels/recipe/stone_paxel.json
@@ -11,5 +11,5 @@ b9249981d81f0e374ac26f67da7f3d14d3296cd7 data/simplepaxels/recipe/netherite_paxe
 440aedeb9f909dd14c2d8a22b9e61ab580d86b69 data/simplepaxels/advancement/recipes/tools/golden_paxel.json
 5ea4ee410f6a329ee1ac6d7d9d2b6f62fa780c16 data/simplepaxels/recipe/netherite_paxel.json
 044d268effc5aec45be1724c958950ab9593e27b data/simplepaxels/advancement/recipes/tools/netherite_paxel_smithing.json
-e04ebe9e5f99f16d34a1e8d37626608c60e654b4 data/simplepaxels/advancement/recipes/tools/stone_paxel.json
 22d0c6bec18b06c0d00a01a080f4b897b75b1e7d data/simplepaxels/advancement/recipes/tools/netherite_paxel.json
+e04ebe9e5f99f16d34a1e8d37626608c60e654b4 data/simplepaxels/advancement/recipes/tools/stone_paxel.json
