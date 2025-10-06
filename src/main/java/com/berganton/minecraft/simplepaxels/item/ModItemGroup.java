@@ -12,7 +12,7 @@ import net.minecraft.registry.RegistryKeys;
 import net.minecraft.text.Text;
 
 public class ModItemGroup {
-    private static final RegistryKey<ItemGroup> KEY = RegistryKey.of(RegistryKeys.ITEM_GROUP, SimplePaxels.id("item_group"));
+    public static final RegistryKey<ItemGroup> KEY = RegistryKey.of(RegistryKeys.ITEM_GROUP, SimplePaxels.id("item_group"));
 
     public static void initialize() {
         ItemGroup itemGroup = FabricItemGroup.builder()
