@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_netherite_paxel": {
+      "conditions": {
+        "items": [
+          {
+            "items": "simplepaxels:netherite_paxel"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "simplepaxels:netherite_paxel"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_netherite_paxel"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "simplepaxels:netherite_paxel"
+    ]
+  }
+}

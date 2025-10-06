@@ -11,6 +11,7 @@ public class SimplePaxelsDataGenerator implements DataGeneratorEntrypoint {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
         pack.addProvider(ModItemTagProvider::new);
         pack.addProvider(ModBlockTagProvider::new);
+        pack.addProvider(ModRecipeProvider::new);
 
         SimplePaxelsLangGenerator.initialize(pack);
 	}

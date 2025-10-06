@@ -1,0 +1,11 @@
+{
+  "replace": true,
+  "values": [
+    "simplepaxels:wooden_paxel",
+    "simplepaxels:stone_paxel",
+    "simplepaxels:iron_paxel",
+    "simplepaxels:golden_paxel",
+    "simplepaxels:diamond_paxel",
+    "simplepaxels:netherite_paxel"
+  ]
+}
