@@ -1,5 +1,7 @@
 package com.berganton.minecraft.simplepaxels.datagen;
 
+import com.berganton.minecraft.simplepaxels.datagen.lang.SimplePaxelsLangGenerator;
+
 import net.fabricmc.fabric.api.datagen.v1.DataGeneratorEntrypoint;
 import net.fabricmc.fabric.api.datagen.v1.FabricDataGenerator;
 
@@ -9,5 +11,7 @@ public class SimplePaxelsDataGenerator implements DataGeneratorEntrypoint {
         FabricDataGenerator.Pack pack = fabricDataGenerator.createPack();
         pack.addProvider(ModItemTagProvider::new);
         pack.addProvider(ModBlockTagProvider::new);
+
+        SimplePaxelsLangGenerator.initialize(pack);
 	}
 }
