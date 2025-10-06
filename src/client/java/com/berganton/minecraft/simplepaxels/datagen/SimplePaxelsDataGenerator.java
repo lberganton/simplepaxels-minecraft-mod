@@ -12,6 +12,7 @@ public class SimplePaxelsDataGenerator implements DataGeneratorEntrypoint {
         pack.addProvider(ModItemTagProvider::new);
         pack.addProvider(ModBlockTagProvider::new);
         pack.addProvider(ModRecipeProvider::new);
+        pack.addProvider(ModModelProvider::new);
 
         SimplePaxelsLangGenerator.initialize(pack);
 	}
