@@ -1,5 +1,7 @@
 package com.berganton.minecraft.simplepaxels.item;
 
+import java.util.function.Function;
+
 import com.berganton.minecraft.simplepaxels.SimplePaxels;
 
 import net.minecraft.item.Item;
@@ -19,6 +21,12 @@ public class ModItems {
 
     public static Item register(String pathname, Item item) {
         RegistryKey<Item> registryKey = RegistryKey.of(RegistryKeys.ITEM, SimplePaxels.id(pathname));
+        return Registry.register(Registries.ITEM, registryKey, item);
+    }
+
+    public static Item register(String pathname, Function<Item.Settings, Item> itemFactory, Item.Settings itemSettings) {
+        RegistryKey<Item> registryKey = RegistryKey.of(RegistryKeys.ITEM, SimplePaxels.id(pathname));
+        Item item = itemFactory.apply(itemSettings);
         return Registry.register(Registries.ITEM, registryKey, item);
     }
 
