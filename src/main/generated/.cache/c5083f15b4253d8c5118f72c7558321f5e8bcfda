@@ -1,7 +1,10 @@
-// 1.21.1	2025-10-06T06:05:40.491030589	SimplePaxels/Model Definitions
+// 1.21.1	2025-10-12T22:35:49.683328049	SimplePaxels/Model Definitions
 c8ad6c8ce913a9564afbb1481e2009940bc36434 assets/simplepaxels/models/item/netherite_paxel.json
+4e056e13db78503ddd2a3b0612aa24b749f34251 assets/simplepaxels/models/item/assembling_table.json
+9bee96e71fa6b1b08cbcd1cd8df5f8a0505b94af assets/simplepaxels/blockstates/assembling_table.json
 bba8cd43638a793d53ea607b6919e3132680b12b assets/simplepaxels/models/item/golden_paxel.json
 a26bb97576db1e3c6fada46f42d6e26de06ce367 assets/simplepaxels/models/item/iron_paxel.json
 1216f15bf096a0854dabb7849840c86560c68b72 assets/simplepaxels/models/item/wooden_paxel.json
 e0fa14dac5a4badf787556a665d005ee2f179997 assets/simplepaxels/models/item/diamond_paxel.json
+40e08bd3d0ed8457d667477f89d3be835690dbe3 assets/simplepaxels/models/block/assembling_table.json
 2efc1326f51321e4671491eda926c718ff8c53d4 assets/simplepaxels/models/item/stone_paxel.json

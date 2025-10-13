@@ -27,12 +27,14 @@ public class ModItemTagProvider extends FabricTagProvider<Item> {
             .add(ModItems.DIAMOND_PAXEL)
             .add(ModItems.NETHERITE_PAXEL)
             .setReplace(true);
-
         getOrCreateTagBuilder(ItemTags.AXES)
-            .addOptionalTag(ModItemTags.PAXELS);
+            .addOptionalTag(ModItemTags.PAXELS)
+            .setReplace(true);
         getOrCreateTagBuilder(ItemTags.PICKAXES)
-            .addOptionalTag(ModItemTags.PAXELS);
+            .addOptionalTag(ModItemTags.PAXELS)
+            .setReplace(true);
         getOrCreateTagBuilder(ItemTags.SHOVELS)
-            .addOptionalTag(ModItemTags.PAXELS);
+            .addOptionalTag(ModItemTags.PAXELS)
+            .setReplace(true);
     }
 }

@@ -6,6 +6,7 @@ import net.minecraft.util.Identifier;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import com.berganton.minecraft.simplepaxels.block.ModBlocks;
 import com.berganton.minecraft.simplepaxels.item.ModItemGroup;
 import com.berganton.minecraft.simplepaxels.item.ModItems;
 
@@ -20,6 +21,7 @@ public class SimplePaxels implements ModInitializer {
 	@Override
 	public void onInitialize() {
         ModItems.initialize();
+        ModBlocks.initialize();
         ModItemGroup.initialize();
 	}
 }

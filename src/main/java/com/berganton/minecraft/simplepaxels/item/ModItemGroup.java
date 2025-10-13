@@ -1,6 +1,7 @@
 package com.berganton.minecraft.simplepaxels.item;
 
 import com.berganton.minecraft.simplepaxels.SimplePaxels;
+import com.berganton.minecraft.simplepaxels.block.ModBlocks;
 
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.item.ItemGroup;
@@ -19,6 +20,7 @@ public class ModItemGroup {
             .displayName(Text.translatable("itemGroup." + SimplePaxels.MOD_ID))
             .icon(() -> new ItemStack(ModItems.NETHERITE_PAXEL))
             .entries((displayContext, entries) -> {
+                entries.add(ModBlocks.ASSEMBLING_TABLE);
                 entries.add(ModItems.WOODEN_PAXEL);
                 entries.add(ModItems.STONE_PAXEL);
                 entries.add(ModItems.IRON_PAXEL);

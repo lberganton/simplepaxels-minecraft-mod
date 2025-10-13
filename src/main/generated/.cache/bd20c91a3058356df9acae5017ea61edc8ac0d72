@@ -1,5 +1,5 @@
-// 1.21.1	2025-10-06T06:05:40.489551517	SimplePaxels/Tags for minecraft:item
+// 1.21.1	2025-10-12T22:35:49.681744443	SimplePaxels/Tags for minecraft:item
 af768e9e03fd88fef56a50e75a79f881cd94a8cd data/simplepaxels/tags/item/paxels.json
-ec8108ac857080b93738ed235a1064185932b3f6 data/minecraft/tags/item/axes.json
-ec8108ac857080b93738ed235a1064185932b3f6 data/minecraft/tags/item/pickaxes.json
-ec8108ac857080b93738ed235a1064185932b3f6 data/minecraft/tags/item/shovels.json
+bd7d4e85ccf2dc82555e8db6a899d07b510c5dbf data/minecraft/tags/item/axes.json
+bd7d4e85ccf2dc82555e8db6a899d07b510c5dbf data/minecraft/tags/item/pickaxes.json
+bd7d4e85ccf2dc82555e8db6a899d07b510c5dbf data/minecraft/tags/item/shovels.json

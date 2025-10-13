@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "simplepaxels:block/assembling_table_bottom",
+    "east": "simplepaxels:block/assembling_table_side",
+    "north": "simplepaxels:block/assembling_table_front",
+    "particle": "simplepaxels:block/assembling_table_front",
+    "south": "simplepaxels:block/assembling_table_front",
+    "up": "simplepaxels:block/assembling_table_top",
+    "west": "simplepaxels:block/assembling_table_side"
+  }
+}

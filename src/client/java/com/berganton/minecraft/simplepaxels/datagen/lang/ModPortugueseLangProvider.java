@@ -2,6 +2,7 @@ package com.berganton.minecraft.simplepaxels.datagen.lang;
 
 import java.util.concurrent.CompletableFuture;
 
+import com.berganton.minecraft.simplepaxels.block.ModBlocks;
 import com.berganton.minecraft.simplepaxels.item.ModItems;
 
 import net.fabricmc.fabric.api.datagen.v1.FabricDataOutput;
@@ -15,6 +16,7 @@ public class ModPortugueseLangProvider extends FabricLanguageProvider {
 
     @Override
     public void generateTranslations(WrapperLookup registryLookup, TranslationBuilder translationBuilder) {
+        translationBuilder.add(ModBlocks.ASSEMBLING_TABLE, "Bancada de Montagem");
         translationBuilder.add(ModItems.WOODEN_PAXEL, "Paxel de Madeira");
         translationBuilder.add(ModItems.STONE_PAXEL, "Paxel de Pedra");
         translationBuilder.add(ModItems.IRON_PAXEL, "Paxel de Ferro");
