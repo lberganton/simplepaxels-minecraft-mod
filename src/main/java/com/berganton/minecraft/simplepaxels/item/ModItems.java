@@ -15,7 +15,7 @@ public class ModItems {
     public static final Item IRON_PAXEL = register("iron_paxel", PaxelItem.factory(Items.IRON_AXE, Items.IRON_PICKAXE, Items.IRON_SHOVEL));
     public static final Item GOLDEN_PAXEL = register("golden_paxel", PaxelItem.factory(Items.GOLDEN_AXE, Items.GOLDEN_PICKAXE, Items.GOLDEN_SHOVEL));
     public static final Item DIAMOND_PAXEL = register("diamond_paxel", PaxelItem.factory(Items.DIAMOND_AXE, Items.DIAMOND_PICKAXE, Items.DIAMOND_SHOVEL));
-    public static final Item NETHERITE_PAXEL = register("netherite_paxel", PaxelItem.factory(Items.NETHERITE_AXE, Items.NETHERITE_PICKAXE, Items.NETHERITE_SHOVEL));
+    public static final Item NETHERITE_PAXEL = register("netherite_paxel", PaxelItem.factory(Items.NETHERITE_AXE, Items.NETHERITE_PICKAXE, Items.NETHERITE_SHOVEL, new Item.Settings().fireproof()));
 
     public static Item register(String pathname, Item item) {
         RegistryKey<Item> registryKey = RegistryKey.of(RegistryKeys.ITEM, SimplePaxels.id(pathname));
